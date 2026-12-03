@@ -1,0 +1,41 @@
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Credentials & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Session tokens, cookies, browser data
+data/sessions/
+*.cookie
+storage_state.json
+
+# Recon dumps, screenshots, and logs
+data/recon/
+*.png
+*.html
+*.har
+logs/
+*.log
+
+# Scraped cache, problem dumps, generated code (solutions can be sensitive or dry-run artifacts)
+data/problems/
+data/solutions/
+data/test_runs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+scratch/
